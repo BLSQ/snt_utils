@@ -8,21 +8,21 @@
     "REPORTING_RATE_PRODUCT_UID": ["pMbC0FJPkcm"]
   },
   "SNT_DATASET_IDENTIFIERS": {
-    "DHIS2_DATASET_EXTRACTS": "snt-dhis2-extracts",
-    "DHIS2_DATASET_FORMATTED": "snt-dhis2-formatted",
-    "DHIS2_POPULATION_TRANSFORMATION": "snt-dhis2-pop-transformation",
-    "DHIS2_REPORTING_RATE": "snt-dhis2-reporting-rate",
-    "DHIS2_OUTLIERS_IMPUTATION": "snt-dhis2-outliers-imputation",
-    "DHIS2_INCIDENCE": "snt-dhis2-incidence",
-    "DHS_INDICATORS": "snt-dhs-indicators",
-    "WORLDPOP_DATASET_EXTRACT": "snt-worldpop-extract",
+    "SNT_DHIS2_EXTRACTS": "snt-dhis2-extracts",
+    "SNT_DHIS2_FORMATTED": "snt-dhis2-formatted",
+    "SNT_DHIS2_POP_TRANSFORMATION": "snt-dhis2-pop-transformation",
+    "SNT_DHIS2_REPORTING_RATE": "snt-dhis2-reporting-rate",
+    "SNT_DHIS2_OUTLIERS_IMPUTATION": "snt-dhis2-outliers-imputation",
+    "SNT_DHIS2_INCIDENCE": "snt-dhis2-incidence",
+    "SNT_DHS_INDICATORS": "snt-dhs-indicators",
+    "SNT_WORLDPOP_EXTRACT": "snt-worldpop-extract",
     "SNT_HEALTHCARE_ACCESS": "snt-healthcare-access",
-    "ERA5_DATASET_CLIMATE": "snt-era5-climate",
+    "SNT_ERA5_CLIMATE": "snt-era5-climate",
     "SNT_SEASONALITY_RAINFALL": "snt-seasonality-rainfall",
     "SNT_SEASONALITY_CASES": "snt-seasonality-cases",
-    "DHIS2_QUALITY_OF_CARE": "snt-dhis2-quality-of-care",
+    "SNT_DHIS2_QUALITY_OF_CARE": "snt-dhis2-quality-of-care",
     "SNT_MAP_EXTRACTS": "snt-map-extracts",
-    "SNT_POPULATION_USER_PROVIDED": "snt-pop-user-provided"
+    "SNT_POP_USER_PROVIDED": "snt-pop-user-provided"
   },
   "DHIS2_DATA_DEFINITIONS": {
     "POPULATION_INDICATOR_DEFINITIONS": {     
