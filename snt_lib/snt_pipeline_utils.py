@@ -515,21 +515,21 @@ def validate_config(config: dict) -> None:
 
     # Required dataset identifiers
     required_dataset_keys = [
-        "DHIS2_DATASET_EXTRACTS",
-        "DHIS2_DATASET_FORMATTED",
-        "DHIS2_POPULATION_TRANSFORMATION",
-        "DHIS2_REPORTING_RATE",
-        "DHIS2_OUTLIERS_IMPUTATION",
-        "DHIS2_INCIDENCE",
-        "DHS_INDICATORS",
-        "WORLDPOP_DATASET_EXTRACT",
+        "SNT_DHIS2_EXTRACTS",
+        "SNT_DHIS2_FORMATTED",
+        "SNT_DHIS2_POP_TRANSFORMATION",
+        "SNT_DHIS2_REPORTING_RATE",
+        "SNT_DHIS2_OUTLIERS_IMPUTATION",
+        "SNT_DHIS2_INCIDENCE",
+        "SNT_DHS_INDICATORS",
+        "SNT_WORLDPOP_EXTRACT",
         "SNT_HEALTHCARE_ACCESS",
-        "ERA5_DATASET_CLIMATE",
+        "SNT_ERA5_CLIMATE",
         "SNT_SEASONALITY_RAINFALL",
         "SNT_SEASONALITY_CASES",
         "SNT_MAP_EXTRACTS",
-        "DHIS2_QUALITY_OF_CARE",
-        "SNT_POPULATION_USER_PROVIDED",
+        "SNT_DHIS2_QUALITY_OF_CARE",
+        "SNT_POP_USER_PROVIDED",
     ]
     for key in required_dataset_keys:
         val = dataset_ids.get(key)
